@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated WhatsApp logs may contain phone numbers and message history.
+PyWhatKit_DB.txt
+
+# Local machine/runtime files.
+.env
+.DS_Store
+Thumbs.db
